@@ -1,0 +1,14 @@
+# requirements.txt
+# -----------------
+# List the external Python libraries this project needs, one per line.
+# Install them all at once with:  pip install -r requirements.txt
+#
+# It is good practice to "pin" a version (e.g. requests==2.32.3) so the
+# project behaves the same on every machine. Add libraries as you need them.
+
+# --- Testing (recommended from day one) ---
+pytest==8.3.4
+
+# --- Add your project's libraries below as you grow, for example: ---
+# anthropic==0.40.0     # to call Claude models
+# python-dotenv==1.0.1  # to load API keys from a .env file

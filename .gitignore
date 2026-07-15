@@ -1,0 +1,35 @@
+# --- Python ---
+# Compiled/cache files Python generates automatically
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+# The isolated library folders — never commit these
+.venv/
+venv/
+env/
+
+# --- Secrets & environment variables ---
+# API keys and passwords go here, NEVER in your code or on GitHub
+.env
+*.key
+
+# --- Data ---
+# Local data files are usually not committed (keep the folder, ignore contents)
+data/*
+!data/.gitkeep
+
+# --- Testing & coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Editors / OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# This file exists so Git keeps the (otherwise empty) `data/` folder.
+# Git does not track empty folders, so we place a small placeholder here.
+#
+# Your actual data files in this folder are ignored by Git (see .gitignore)
+# because data is often large, private, or machine-specific.
